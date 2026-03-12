@@ -1,0 +1,19 @@
+name: Manual Env Example
+
+on:
+  workflow_dispatch:
+
+env:
+  APP_NAME: "DevOps-App"
+  ENVIRONMENT: "dev"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print App Name
+        run: echo "Application Name is $APP_NAME"
+
+      - name: Print Environment
+        run: echo "Environment is $ENVIRONMENT"
